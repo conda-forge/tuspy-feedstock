@@ -1,13 +1,13 @@
 {% set name = "tuspy" %}
-{% set version = "1.1.0" %}
+{% set version = "1.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/tuspy-{{ version }}.tar.gz
-  sha256: 156734eac5c61a046cfecd70f14119f05be92cce198eb5a1a99a664482bedb89
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/tuspy-{{ version }}.tar.gz
+  sha256: 0cfdb4775bd5d23afd6b35180809984b7763e9cfd5656a5b86831cf504e788d7
 
 build:
   noarch: python
